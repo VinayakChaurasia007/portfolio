@@ -4,8 +4,8 @@ import SectionHeading from './SectionHeading';
 
 const achievements = [
   {
-    title: "Specialist on Codeforces",
-    desc: "Max Rating 1599",
+    title: "Expert on Codeforces",
+    desc: "Max Rating 1652",
     icon: <Trophy className="text-primary" size={24} />,
     color: "primary",
     link: "https://codeforces.com/profile/VinCode"
