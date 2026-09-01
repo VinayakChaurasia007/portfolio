@@ -29,7 +29,7 @@ const education = [
     date: "Aug 2023 - May 2027",
     school: "Indian Institute of Information Technology, Lucknow",
     degree: "B.Tech, Computer Science & Engineering",
-    score: "GPA: 8.62 / 10"
+    score: "GPA: 8.82 / 10"
   },
   {
     date: "2022 - 2023",
