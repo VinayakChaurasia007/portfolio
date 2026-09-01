@@ -70,7 +70,7 @@ const About = () => {
   "education": {
     "school": "IIIT Lucknow",
     "degree": "B.Tech CSE",
-    "gpa": 8.62
+    "gpa": 8.82
   },
   "contact": "vinayakchaurasia641@gmail.com"
 }`}
