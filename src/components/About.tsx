@@ -5,7 +5,7 @@ import SectionHeading from './SectionHeading';
 
 const About = () => {
   const highlights = [
-    "B.Tech in Computer Science at IIIT Lucknow (2023-2027) - GPA 8.62/10",
+    "B.Tech in Computer Science at IIIT Lucknow (2023-2027) - GPA 8.82/10",
     "Senior Member, Competitive Programming & Web Development Wings at Axios",
     "Mentor students, organize technical events and host workshops",
     "Solved 900+ problems · 80+ contests across major CP platforms"
@@ -24,7 +24,7 @@ const About = () => {
           className="lg:w-1/2 space-y-6 text-gray-300 leading-relaxed"
         >
           <p>
-            Hello! I'm <span className="text-primary font-medium">Vinayak</span> - a software engineer who loves turning ideas into clean, fast and reliable products. I'm currently pursuing my B.Tech in Computer Science at the <strong className="text-white font-medium">Indian Institute of Information Technology, Lucknow</strong>, maintaining a GPA of <span className="text-primary font-fira-code">8.62 / 10</span>.
+            Hello! I'm <span className="text-primary font-medium">Vinayak</span> - a software engineer who loves turning ideas into clean, fast and reliable products. I'm currently pursuing my B.Tech in Computer Science at the <strong className="text-white font-medium">Indian Institute of Information Technology, Lucknow</strong>, maintaining a GPA of <span className="text-primary font-fira-code">8.82 / 10</span>.
           </p>
           <p>
             I serve as a Senior Member of the <span className="text-primary font-medium">Competitive Programming</span> and <span className="text-primary font-medium">Web Development</span> wings at Axios, where I mentor juniors, host workshops, and organize technical events on campus.
