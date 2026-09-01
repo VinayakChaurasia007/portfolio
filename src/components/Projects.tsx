@@ -5,6 +5,14 @@ import SectionHeading from './SectionHeading';
 
 const projects = [
   {
+  title: "SecureVision",
+  category: "FULL-STACK / CYBERSECURITY",
+  description: "Secure online examination platform with real-time proctoring and multi-layered anti-cheating mechanisms.\n\nBuilt a Node.js + Express backend with a React proctor dashboard and an Electron-based student client. Integrated PostgreSQL with Prisma, Socket.IO for real-time communication, and a Rust security daemon for OS-level monitoring.",
+  tags: ["Node.js", "Express", "React", "PostgreSQL", "Prisma", "Electron", "Rust", "Socket.IO"],
+  github: "https://github.com/prathamhole14/secureVision",
+  link: "https://github.com/prathamhole14/secureVision"
+},
+  {
     title: "Travelpedia",
     category: "FULL-STACK",
     description: "Full-stack travel planner with secure auth and personalized recommendations.\n\nEngineered a modular Spring Boot backend and a responsive React + Vite frontend. Implemented JWT-based authentication and a core trip-planning feature that delivers personalized itineraries.",
